@@ -108,3 +108,13 @@
 # These clases contain references to cordova webView
 -keep class com.ionicframework.cordova.webview.** {*; }
 -keep class com.ionicframework.cordova.webview.*
+
+
+# new classes added for prevent app build issue
+-dontwarn javax.lang.model.element.Modifier
+-dontwarn javax.naming.*
+-dontwarn javax.naming.directory.*
+-dontwarn javax.naming.ldap.*
+-dontwarn org.ietf.jgss.*
+
+
